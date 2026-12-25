@@ -7047,5 +7047,68 @@
     "workflow": "day2-ops-capi-pnp",
     "job": "v2-16",
     "timestamp": "2026-12-24T22:23:28Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "capi-pnp-cluster-provisioning",
+    "job": "v2-15",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "capi-pnp-cluster-provisioning",
+    "job": "v2-16",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "cluster-provisioning",
+    "job": "v2-14",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "cluster-provisioning",
+    "job": "v2-15",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "cluster-provisioning",
+    "job": "v2-16",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "community-to-prime-upgrade",
+    "job": "v2-15",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "community-to-prime-upgrade",
+    "job": "v2-16",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "day2-ops-capi-pnp",
+    "job": "v2-15",
+    "timestamp": "2026-12-25T04:00:40Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "day2-ops-capi-pnp",
+    "job": "v2-16",
+    "timestamp": "2026-12-25T04:00:40Z"
   }
 ]
